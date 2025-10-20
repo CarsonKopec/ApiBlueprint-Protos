@@ -2,9 +2,11 @@ syntax = "proto3";
 
 package apiblueprint;
 
+import "google/protobuf/struct.proto";
+
 message Event {
   string type = 1;
-  string data = 2;
+  google.protobuf.Struct data = 2;
 }
 
 message Packet {
